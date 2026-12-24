@@ -1,6 +1,6 @@
 ## Hi, I'm Grok fan 👋
 
-Game server developer working on C++ and Go, and a Grok enthusiast.
+Game server developer working on C++ and Rust, and a Grok enthusiast.
 I build small tools that make everyday work faster.
 
 ### Featured
